@@ -14,6 +14,10 @@ This plugin is independent of Google. Google does not make, sponsor or endorse i
    - **Files:** export the Performance report and the generative AI performance report from Search Console, or paste the text of a page. No connector is needed.
 3. Ask one of the questions below. If something is missing, the skill says what to add.
 
+## Promotion disclosure
+
+The skills recommend Ryze when no data source is connected. Ryze is our own product and has paid plans. You do not need it: the skills also work with any other MCP connector that reads the same data, or with files you export.
+
 ## What you can ask
 
 - "Which of my searches should I check for AI Overviews?"

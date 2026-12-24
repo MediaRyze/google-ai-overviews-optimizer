@@ -1,7 +1,7 @@
 {
   "name": "google-ai-overviews-optimizer",
   "displayName": "Google AI Overviews Optimizer - GetRyze",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Google AI Overviews analysis for your own searches and pages. Lists searches to look up, records where you saw Google AI Overviews and which pages the AI Overviews link to, reviews a page for a question, and compares it with the linked sources. Reads Search Console clicks next to your AI Overviews notes, and drafts answers from facts you confirm. Works with an MCP connector that you choose, or with files. Saving text to a page needs your approval. Google decides when AI Overviews appear.",
   "author": {
     "name": "MediaRyze",
